@@ -1,0 +1,29 @@
+# (Lihat "Panduan" dari GitHub di repo Anda)
+----GANTI URL DENGAN REPO ASLI----
+git remote add origin https://github.com/NAMA_USER_ANDA/proyek-magang-backend.git
+
+----SIMPAN CATATAN----
+git add .
+git commit -m "Proyek awal: API Hello World"
+
+-----DORONG KE GitHub----
+git push -u origin main
+
+----UNTUK MELIHAT HISTORY PERUBAHAN----
+git log --oneline
+
+
+
+
+SQL 
+
+-- 1. Buat "Buku Catatan" (database) kita.
+-- Jangan lupa titik koma (;) di akhir!
+CREATE DATABASE todo_app_db;
+
+-- 2. Buat "Kunci" (password) untuk user 'postgres'.
+-- GANTI 'PASSWORD_ANDA' dengan password sungguhan.
+ALTER USER postgres WITH PASSWORD 'PASSWORD_ANDA';
+
+-- 3. Keluar dari "Brankas"
+\q
